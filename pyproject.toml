@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chibi-torch"
+version = "0.1.0"
+description = "Minimal Japanese TTS (chibi-tts + chibi-yomi, 24 kHz) running on PyTorch (TorchScript) and NumPy"
+readme = "README.md"
+authors = [{ name = "@nnn112358" }]
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "torch",
+]
+
+[project.scripts]
+chibi-tts = "chibi_torch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["python"]

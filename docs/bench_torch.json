@@ -1,0 +1,668 @@
+{
+  "meta": {
+    "cpu": "12th Gen Intel(R) Core(TM) i9-12900H",
+    "os": "Linux 6.17.0-22-generic (x86_64)",
+    "voice": "yamato",
+    "standard_sentences": 6,
+    "repeat": "1 warmup + 5 runs x 3 processes (median)",
+    "date": "2026-12-21",
+    "runtime": "torch 2.12.0+cpu (Python) / LibTorch from the same wheel (C++), numpy 2.5.5",
+    "note": "pytorch_* = python/ (chibi_torch), torchcpp_* = cpp/ (LibTorch). Measured with runtimes/bench.py of the comparison report (Chibi-TTS_cpp/docs)."
+  },
+  "standard": {
+    "1": {
+      "pytorch_fp32": {
+        "audio_s": 15.392,
+        "voice_ms": 219.8,
+        "yomi_ms": 49.8,
+        "total_ms": 269.8,
+        "rtf_voice": 0.01428,
+        "xrt_voice": 70.0,
+        "rtf_total": 0.01753,
+        "xrt_total": 57.0,
+        "load_ms": 47.7,
+        "loaded_mib": 280.9,
+        "peak_mib": 321.2,
+        "rss_mib": 321.2,
+        "total_ms_runs": [
+          276.2,
+          262.9,
+          269.8
+        ],
+        "runtime": "pytorch(python)",
+        "precision": "fp32",
+        "label": "pytorch(python) fp32",
+        "model_mb": 59.37
+      },
+      "pytorch_int8": {
+        "audio_s": 15.339,
+        "voice_ms": 194.6,
+        "yomi_ms": 34.9,
+        "total_ms": 229.3,
+        "rtf_voice": 0.01269,
+        "xrt_voice": 78.8,
+        "rtf_total": 0.01495,
+        "xrt_total": 66.9,
+        "load_ms": 51.5,
+        "loaded_mib": 263.1,
+        "peak_mib": 301.4,
+        "rss_mib": 301.4,
+        "total_ms_runs": [
+          244.8,
+          229.3,
+          229.1
+        ],
+        "runtime": "pytorch(python)",
+        "precision": "int8",
+        "label": "pytorch(python) int8",
+        "model_mb": 29.26
+      },
+      "pytorch_int4": {
+        "audio_s": 15.573,
+        "voice_ms": 318.7,
+        "yomi_ms": 61.6,
+        "total_ms": 380.3,
+        "rtf_voice": 0.02046,
+        "xrt_voice": 48.9,
+        "rtf_total": 0.02442,
+        "xrt_total": 40.9,
+        "load_ms": 46.6,
+        "loaded_mib": 250.1,
+        "peak_mib": 292.6,
+        "rss_mib": 291.8,
+        "total_ms_runs": [
+          359.4,
+          384.3,
+          380.3
+        ],
+        "runtime": "pytorch(python)",
+        "precision": "int4",
+        "label": "pytorch(python) int4",
+        "model_mb": 25.7
+      },
+      "torchcpp_fp32": {
+        "audio_s": 15.392,
+        "voice_ms": 167.3,
+        "yomi_ms": 48.3,
+        "total_ms": 215.6,
+        "rtf_voice": 0.01087,
+        "xrt_voice": 92.0,
+        "rtf_total": 0.014,
+        "xrt_total": 71.4,
+        "load_ms": 49.1,
+        "loaded_mib": 170.5,
+        "peak_mib": 204.3,
+        "rss_mib": 203.4,
+        "total_ms_runs": [
+          220.5,
+          215.6,
+          206.4
+        ],
+        "runtime": "pytorch(C++)",
+        "precision": "fp32",
+        "label": "pytorch(C++) fp32",
+        "model_mb": 59.37
+      },
+      "torchcpp_int8": {
+        "audio_s": 15.339,
+        "voice_ms": 139.0,
+        "yomi_ms": 33.8,
+        "total_ms": 171.6,
+        "rtf_voice": 0.00906,
+        "xrt_voice": 110.3,
+        "rtf_total": 0.01119,
+        "xrt_total": 89.4,
+        "load_ms": 54.7,
+        "loaded_mib": 152.7,
+        "peak_mib": 184.6,
+        "rss_mib": 183.3,
+        "total_ms_runs": [
+          171.3,
+          171.6,
+          178.6
+        ],
+        "runtime": "pytorch(C++)",
+        "precision": "int8",
+        "label": "pytorch(C++) int8",
+        "model_mb": 29.26
+      },
+      "torchcpp_int4": {
+        "audio_s": 15.573,
+        "voice_ms": 252.5,
+        "yomi_ms": 60.2,
+        "total_ms": 312.7,
+        "rtf_voice": 0.01621,
+        "xrt_voice": 61.7,
+        "rtf_total": 0.02008,
+        "xrt_total": 49.8,
+        "load_ms": 46.1,
+        "loaded_mib": 139.7,
+        "peak_mib": 176.9,
+        "rss_mib": 175.6,
+        "total_ms_runs": [
+          312.7,
+          318.3,
+          309.7
+        ],
+        "runtime": "pytorch(C++)",
+        "precision": "int4",
+        "label": "pytorch(C++) int4",
+        "model_mb": 25.7
+      }
+    },
+    "4": {
+      "pytorch_fp32": {
+        "audio_s": 15.392,
+        "voice_ms": 169.1,
+        "yomi_ms": 26.3,
+        "total_ms": 196.1,
+        "rtf_voice": 0.01099,
+        "xrt_voice": 91.0,
+        "rtf_total": 0.01274,
+        "xrt_total": 78.5,
+        "load_ms": 52.2,
+        "loaded_mib": 281.0,
+        "peak_mib": 321.9,
+        "rss_mib": 320.8,
+        "total_ms_runs": [
+          196.1,
+          196.9,
+          186.6
+        ],
+        "runtime": "pytorch(python)",
+        "precision": "fp32",
+        "label": "pytorch(python) fp32",
+        "model_mb": 59.37
+      },
+      "pytorch_int8": {
+        "audio_s": 15.339,
+        "voice_ms": 161.6,
+        "yomi_ms": 22.1,
+        "total_ms": 184.1,
+        "rtf_voice": 0.01053,
+        "xrt_voice": 94.9,
+        "rtf_total": 0.012,
+        "xrt_total": 83.3,
+        "load_ms": 55.2,
+        "loaded_mib": 263.2,
+        "peak_mib": 302.1,
+        "rss_mib": 301.3,
+        "total_ms_runs": [
+          184.1,
+          185.7,
+          180.8
+        ],
+        "runtime": "pytorch(python)",
+        "precision": "int8",
+        "label": "pytorch(python) int8",
+        "model_mb": 29.26
+      },
+      "pytorch_int4": {
+        "audio_s": 15.573,
+        "voice_ms": 190.1,
+        "yomi_ms": 29.0,
+        "total_ms": 218.9,
+        "rtf_voice": 0.01221,
+        "xrt_voice": 81.9,
+        "rtf_total": 0.01406,
+        "xrt_total": 71.1,
+        "load_ms": 50.0,
+        "loaded_mib": 250.3,
+        "peak_mib": 294.4,
+        "rss_mib": 294.4,
+        "total_ms_runs": [
+          216.3,
+          228.0,
+          218.9
+        ],
+        "runtime": "pytorch(python)",
+        "precision": "int4",
+        "label": "pytorch(python) int4",
+        "model_mb": 25.7
+      },
+      "torchcpp_fp32": {
+        "audio_s": 15.392,
+        "voice_ms": 83.8,
+        "yomi_ms": 21.3,
+        "total_ms": 105.1,
+        "rtf_voice": 0.00545,
+        "xrt_voice": 183.7,
+        "rtf_total": 0.00683,
+        "xrt_total": 146.5,
+        "load_ms": 51.4,
+        "loaded_mib": 170.8,
+        "peak_mib": 205.8,
+        "rss_mib": 204.5,
+        "total_ms_runs": [
+          105.1,
+          104.3,
+          106.6
+        ],
+        "runtime": "pytorch(C++)",
+        "precision": "fp32",
+        "label": "pytorch(C++) fp32",
+        "model_mb": 59.37
+      },
+      "torchcpp_int8": {
+        "audio_s": 15.339,
+        "voice_ms": 84.3,
+        "yomi_ms": 19.2,
+        "total_ms": 103.5,
+        "rtf_voice": 0.0055,
+        "xrt_voice": 182.0,
+        "rtf_total": 0.00675,
+        "xrt_total": 148.2,
+        "load_ms": 57.3,
+        "loaded_mib": 152.9,
+        "peak_mib": 186.0,
+        "rss_mib": 184.5,
+        "total_ms_runs": [
+          103.7,
+          101.4,
+          103.5
+        ],
+        "runtime": "pytorch(C++)",
+        "precision": "int8",
+        "label": "pytorch(C++) int8",
+        "model_mb": 29.26
+      },
+      "torchcpp_int4": {
+        "audio_s": 15.573,
+        "voice_ms": 112.2,
+        "yomi_ms": 27.6,
+        "total_ms": 138.9,
+        "rtf_voice": 0.00721,
+        "xrt_voice": 138.8,
+        "rtf_total": 0.00892,
+        "xrt_total": 112.1,
+        "load_ms": 49.6,
+        "loaded_mib": 140.1,
+        "peak_mib": 177.3,
+        "rss_mib": 176.2,
+        "total_ms_runs": [
+          138.9,
+          143.3,
+          137.0
+        ],
+        "runtime": "pytorch(C++)",
+        "precision": "int4",
+        "label": "pytorch(C++) int4",
+        "model_mb": 25.7
+      }
+    }
+  },
+  "length_1thread": {
+    "pytorch_fp32": {
+      "runtime": "pytorch(python)",
+      "precision": "fp32",
+      "label": "pytorch(python) fp32",
+      "short": {
+        "audio_s": 1.952,
+        "voice_ms": 28.5,
+        "yomi_ms": 7.4,
+        "total_ms": 35.8,
+        "rtf_voice": 0.01462,
+        "xrt_voice": 68.4,
+        "rtf_total": 0.01836,
+        "xrt_total": 54.5,
+        "load_ms": 47.7,
+        "loaded_mib": 280.8,
+        "peak_mib": 318.8,
+        "rss_mib": 317.2,
+        "total_ms_runs": [
+          36.2,
+          35.8,
+          35.8
+        ]
+      },
+      "medium": {
+        "audio_s": 12.096,
+        "voice_ms": 219.3,
+        "yomi_ms": 27.3,
+        "total_ms": 246.5,
+        "rtf_voice": 0.01813,
+        "xrt_voice": 55.2,
+        "rtf_total": 0.02038,
+        "xrt_total": 49.1,
+        "load_ms": 46.1,
+        "loaded_mib": 280.8,
+        "peak_mib": 335.8,
+        "rss_mib": 329.9,
+        "total_ms_runs": [
+          246.5,
+          248.0,
+          244.4
+        ]
+      },
+      "long": {
+        "audio_s": 28.181,
+        "voice_ms": 753.0,
+        "yomi_ms": 73.5,
+        "total_ms": 826.6,
+        "rtf_voice": 0.02672,
+        "xrt_voice": 37.4,
+        "rtf_total": 0.02933,
+        "xrt_total": 34.1,
+        "load_ms": 48.7,
+        "loaded_mib": 280.8,
+        "peak_mib": 367.0,
+        "rss_mib": 348.9,
+        "total_ms_runs": [
+          837.5,
+          810.4,
+          826.6
+        ]
+      }
+    },
+    "pytorch_int8": {
+      "runtime": "pytorch(python)",
+      "precision": "int8",
+      "label": "pytorch(python) int8",
+      "short": {
+        "audio_s": 1.952,
+        "voice_ms": 24.4,
+        "yomi_ms": 5.2,
+        "total_ms": 29.6,
+        "rtf_voice": 0.01251,
+        "xrt_voice": 79.9,
+        "rtf_total": 0.01519,
+        "xrt_total": 65.8,
+        "load_ms": 52.1,
+        "loaded_mib": 263.0,
+        "peak_mib": 298.9,
+        "rss_mib": 297.3,
+        "total_ms_runs": [
+          29.6,
+          29.4,
+          30.6
+        ]
+      },
+      "medium": {
+        "audio_s": 12.032,
+        "voice_ms": 201.0,
+        "yomi_ms": 21.7,
+        "total_ms": 222.6,
+        "rtf_voice": 0.0167,
+        "xrt_voice": 59.9,
+        "rtf_total": 0.0185,
+        "xrt_total": 54.1,
+        "load_ms": 53.7,
+        "loaded_mib": 263.0,
+        "peak_mib": 313.7,
+        "rss_mib": 313.7,
+        "total_ms_runs": [
+          229.6,
+          222.6,
+          220.6
+        ]
+      },
+      "long": {
+        "audio_s": 27.957,
+        "voice_ms": 686.9,
+        "yomi_ms": 60.2,
+        "total_ms": 747.3,
+        "rtf_voice": 0.02457,
+        "xrt_voice": 40.7,
+        "rtf_total": 0.02673,
+        "xrt_total": 37.4,
+        "load_ms": 52.7,
+        "loaded_mib": 263.0,
+        "peak_mib": 348.8,
+        "rss_mib": 335.0,
+        "total_ms_runs": [
+          763.5,
+          729.6,
+          747.3
+        ]
+      }
+    },
+    "pytorch_int4": {
+      "runtime": "pytorch(python)",
+      "precision": "int4",
+      "label": "pytorch(python) int4",
+      "short": {
+        "audio_s": 2.091,
+        "voice_ms": 40.8,
+        "yomi_ms": 8.6,
+        "total_ms": 49.4,
+        "rtf_voice": 0.01953,
+        "xrt_voice": 51.2,
+        "rtf_total": 0.02364,
+        "xrt_total": 42.3,
+        "load_ms": 46.0,
+        "loaded_mib": 250.2,
+        "peak_mib": 291.0,
+        "rss_mib": 289.9,
+        "total_ms_runs": [
+          48.4,
+          49.4,
+          50.6
+        ]
+      },
+      "medium": {
+        "audio_s": 12.107,
+        "voice_ms": 288.9,
+        "yomi_ms": 41.2,
+        "total_ms": 331.5,
+        "rtf_voice": 0.02386,
+        "xrt_voice": 41.9,
+        "rtf_total": 0.02738,
+        "xrt_total": 36.5,
+        "load_ms": 45.5,
+        "loaded_mib": 250.2,
+        "peak_mib": 306.9,
+        "rss_mib": 302.9,
+        "total_ms_runs": [
+          331.5,
+          332.8,
+          330.1
+        ]
+      },
+      "long": {
+        "audio_s": 28.299,
+        "voice_ms": 880.2,
+        "yomi_ms": 102.8,
+        "total_ms": 983.9,
+        "rtf_voice": 0.0311,
+        "xrt_voice": 32.2,
+        "rtf_total": 0.03477,
+        "xrt_total": 28.8,
+        "load_ms": 46.0,
+        "loaded_mib": 250.1,
+        "peak_mib": 333.9,
+        "rss_mib": 315.4,
+        "total_ms_runs": [
+          985.5,
+          976.6,
+          983.9
+        ]
+      }
+    },
+    "torchcpp_fp32": {
+      "runtime": "pytorch(C++)",
+      "precision": "fp32",
+      "label": "pytorch(C++) fp32",
+      "short": {
+        "audio_s": 1.952,
+        "voice_ms": 19.9,
+        "yomi_ms": 6.6,
+        "total_ms": 26.6,
+        "rtf_voice": 0.01022,
+        "xrt_voice": 97.9,
+        "rtf_total": 0.01362,
+        "xrt_total": 73.4,
+        "load_ms": 48.1,
+        "loaded_mib": 170.6,
+        "peak_mib": 202.8,
+        "rss_mib": 202.0,
+        "total_ms_runs": [
+          26.6,
+          26.6,
+          27.1
+        ]
+      },
+      "medium": {
+        "audio_s": 12.096,
+        "voice_ms": 185.9,
+        "yomi_ms": 28.9,
+        "total_ms": 214.8,
+        "rtf_voice": 0.01537,
+        "xrt_voice": 65.1,
+        "rtf_total": 0.01776,
+        "xrt_total": 56.3,
+        "load_ms": 47.3,
+        "loaded_mib": 170.5,
+        "peak_mib": 211.0,
+        "rss_mib": 204.2,
+        "total_ms_runs": [
+          214.2,
+          225.2,
+          214.8
+        ]
+      },
+      "long": {
+        "audio_s": 28.181,
+        "voice_ms": 666.6,
+        "yomi_ms": 81.2,
+        "total_ms": 747.9,
+        "rtf_voice": 0.02366,
+        "xrt_voice": 42.3,
+        "rtf_total": 0.02654,
+        "xrt_total": 37.7,
+        "load_ms": 47.9,
+        "loaded_mib": 170.5,
+        "peak_mib": 221.9,
+        "rss_mib": 205.3,
+        "total_ms_runs": [
+          728.0,
+          785.7,
+          747.9
+        ]
+      }
+    },
+    "torchcpp_int8": {
+      "runtime": "pytorch(C++)",
+      "precision": "int8",
+      "label": "pytorch(C++) int8",
+      "short": {
+        "audio_s": 1.952,
+        "voice_ms": 17.7,
+        "yomi_ms": 4.8,
+        "total_ms": 22.5,
+        "rtf_voice": 0.00906,
+        "xrt_voice": 110.4,
+        "rtf_total": 0.01151,
+        "xrt_total": 86.9,
+        "load_ms": 54.9,
+        "loaded_mib": 152.7,
+        "peak_mib": 183.3,
+        "rss_mib": 182.2,
+        "total_ms_runs": [
+          20.6,
+          22.5,
+          22.6
+        ]
+      },
+      "medium": {
+        "audio_s": 12.032,
+        "voice_ms": 171.9,
+        "yomi_ms": 24.8,
+        "total_ms": 197.7,
+        "rtf_voice": 0.01428,
+        "xrt_voice": 70.0,
+        "rtf_total": 0.01643,
+        "xrt_total": 60.9,
+        "load_ms": 54.1,
+        "loaded_mib": 152.6,
+        "peak_mib": 190.6,
+        "rss_mib": 183.8,
+        "total_ms_runs": [
+          201.4,
+          197.7,
+          191.5
+        ]
+      },
+      "long": {
+        "audio_s": 27.957,
+        "voice_ms": 632.7,
+        "yomi_ms": 70.0,
+        "total_ms": 702.8,
+        "rtf_voice": 0.02263,
+        "xrt_voice": 44.2,
+        "rtf_total": 0.02514,
+        "xrt_total": 39.8,
+        "load_ms": 54.0,
+        "loaded_mib": 152.7,
+        "peak_mib": 201.0,
+        "rss_mib": 184.9,
+        "total_ms_runs": [
+          705.2,
+          701.9,
+          702.8
+        ]
+      }
+    },
+    "torchcpp_int4": {
+      "runtime": "pytorch(C++)",
+      "precision": "int4",
+      "label": "pytorch(C++) int4",
+      "short": {
+        "audio_s": 2.091,
+        "voice_ms": 32.2,
+        "yomi_ms": 8.0,
+        "total_ms": 40.2,
+        "rtf_voice": 0.0154,
+        "xrt_voice": 65.0,
+        "rtf_total": 0.01923,
+        "xrt_total": 52.0,
+        "load_ms": 46.7,
+        "loaded_mib": 139.7,
+        "peak_mib": 175.3,
+        "rss_mib": 174.3,
+        "total_ms_runs": [
+          40.1,
+          40.2,
+          40.7
+        ]
+      },
+      "medium": {
+        "audio_s": 12.107,
+        "voice_ms": 268.9,
+        "yomi_ms": 44.3,
+        "total_ms": 313.1,
+        "rtf_voice": 0.02221,
+        "xrt_voice": 45.0,
+        "rtf_total": 0.02586,
+        "xrt_total": 38.7,
+        "load_ms": 46.1,
+        "loaded_mib": 139.7,
+        "peak_mib": 183.3,
+        "rss_mib": 176.1,
+        "total_ms_runs": [
+          310.3,
+          330.1,
+          313.1
+        ]
+      },
+      "long": {
+        "audio_s": 28.299,
+        "voice_ms": 858.7,
+        "yomi_ms": 115.2,
+        "total_ms": 973.9,
+        "rtf_voice": 0.03034,
+        "xrt_voice": 33.0,
+        "rtf_total": 0.03441,
+        "xrt_total": 29.1,
+        "load_ms": 46.8,
+        "loaded_mib": 139.6,
+        "peak_mib": 194.7,
+        "rss_mib": 176.7,
+        "total_ms_runs": [
+          979.6,
+          973.9,
+          969.2
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# TorchScript models (tools/export_torchscript.py が公式の重みから作る)
+models/
+models_int8/
+models_int4/
+*.pt
+
+# Generated audio & Python / C++ artifacts
+*.wav
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+uv.lock
+build/
+dist/
+.DS_Store
